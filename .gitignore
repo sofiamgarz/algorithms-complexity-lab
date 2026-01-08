@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+test_c_algos
+.pytest_cache/
+.ruff_cache/
+.DS_Store
