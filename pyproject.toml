@@ -1,0 +1,16 @@
+[project]
+name = "algorithms-complexity-lab"
+version = "1.0.0"
+description = "Core algorithms, data structures, C11 LRU cache, and empirical complexity verification."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
